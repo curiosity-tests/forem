@@ -48,7 +48,7 @@ run-name: "CI ${{ inputs.leg || 'push' }} ${{ inputs.racecar_run }}"
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       E2E: true
 
@@ -160,7 +160,7 @@ jobs:
         fi
         echo "instrumentation check passed"
   rspec:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: [build]
     timeout-minutes: 20
     env:
